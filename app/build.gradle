@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    compileSdk 33
+    compileSdk 36
     namespace 'com.fyber.offerwall.sampleapp'
 
     defaultConfig {
         applicationId "com.fyber.offerwall.sample"
         minSdk 23
-        targetSdk 33
+        targetSdk 36
         versionCode 1
         versionName "1.0"
     }
